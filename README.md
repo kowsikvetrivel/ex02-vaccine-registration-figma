@@ -32,5 +32,7 @@ A responsive design for booking a vaccine slot at a rural health center in three
 
 The name, ID and booking shown are sample data.
 
+**Lab record:** [Ex02_Vaccine_Registration_Figma.pdf](Ex02_Vaccine_Registration_Figma.pdf)
+
 ---
 25ITC11 Web Frameworks lab, Experiment 2

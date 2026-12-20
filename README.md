@@ -2,6 +2,8 @@
 
 A responsive design for booking a vaccine slot at a rural health center in three steps: choose a slot, confirm details and receive a QR code.
 
+**Figma file:** https://www.figma.com/design/os0wnOMVsaKpvLaRpGXSSt
+
 ## Mobile
 ![Mobile screens](Screen_Previews/All_Mobile.png)
 
@@ -14,6 +16,7 @@ A responsive design for booking a vaccine slot at a rural health center in three
 - Large text and buttons for users who are new to smartphones
 - Mobile screens are stacked. Desktop screens show the calendar and details side by side
 - The QR code can be saved and used without internet
+- In Figma, the screens use Auto Layout and shared components (button, slot, day, field, calendar)
 
 ## Prototype links
 | Screen | Button | Opens |
@@ -24,8 +27,8 @@ A responsive design for booking a vaccine slot at a rural health center in three
 | QR code | Back to Home | Choose slot |
 
 ## Files
-- `Figma_Import/`: the screens as SVG files. Drag them into a Figma design file to edit them.
-- `Screen_Previews/`: the screens as pictures
+- `Figma_Import/`: first version of the screens as SVG files, before Auto Layout was added in Figma
+- `Screen_Previews/`: pictures of the final Figma screens
 
 The name, ID and booking shown are sample data.
 
